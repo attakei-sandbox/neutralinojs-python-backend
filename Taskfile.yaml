@@ -7,7 +7,15 @@ tasks:
       - 'lefthook install'
   setup-js:
     cmds:
-      - bun install
+      - bun install --workspaces
   setup-python:
     cmds:
       - uv sync
+  run-app:
+    dir: './desktop'
+    cmds:
+      - 'bun x neu run'
+  build-release:
+    dir: './desktop'
+    cmds:
+      - 'bun x neu build --release --clean --embed-resources {{.CLI_ARGS}}'
