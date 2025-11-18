@@ -1,0 +1,9 @@
+[project]
+name = "backend"
+version = "0.0.0"
+description = "Backend app for NeutralinoJS"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "websocket-client>=1.9.0",
+]

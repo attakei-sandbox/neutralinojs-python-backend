@@ -13,7 +13,7 @@
     "enabled": true,
     "writeToLogFile": true
   },
-  "nativeAllowList": ["app.*", "os.*", "debug.log"],
+  "nativeAllowList": ["app.*", "os.*", "debug.log", "extensions.*"],
   "globalVariables": {
     "TEST1": "Hello",
     "TEST2": [2, 4, 5],
@@ -22,6 +22,11 @@
       "value2": {}
     }
   },
+  "enableExtensions": true,
+  "extensions": [
+    {"id": "dev.attakei.demo.neutralinojs.python.backend",
+    "command": "uv --directory=../backend/ run main.py"}
+  ],
   "modes": {
     "window": {
       "title": "desktop",
