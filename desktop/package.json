@@ -1,0 +1,21 @@
+{
+  "name": "desktop",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "vite": "^7.2.2",
+    "vite-plugin-neutralino": "^1.0.3"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@neutralinojs/lib": "^6.3.0"
+  }
+}

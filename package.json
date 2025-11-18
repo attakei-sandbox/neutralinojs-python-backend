@@ -1,6 +1,9 @@
 {
   "name": "neutralinojs-python-backend",
   "private": true,
+  "workspaces": [
+    "desktop"
+  ],
   "devDependencies": {
     "@biomejs/biome": "^2.3.6",
     "@neutralinojs/neu": "^11.6.0"
