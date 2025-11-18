@@ -1,0 +1,13 @@
+version: '3'
+
+tasks:
+  setup:
+    deps: [setup-js, setup-python]
+    cmds:
+      - 'lefthook install'
+  setup-js:
+    cmds:
+      - bun install
+  setup-python:
+    cmds:
+      - uv sync

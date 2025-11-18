@@ -1,0 +1,9 @@
+{
+  "name": "neutralinojs-python-backend",
+  "private": true,
+  "devDependencies": {
+    "@biomejs/biome": "^2.3.6",
+    "@neutralinojs/neu": "^11.6.0"
+  },
+  "peerDependencies": {}
+}

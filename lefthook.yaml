@@ -1,0 +1,19 @@
+templates:
+  # This hooks require uv to run
+  run_python: 'uv run'
+  run_npm: 'bun run'
+
+remotes:
+  - git_url: 'https://github.com/attakei/workspace-configs'
+    ref: 'v0.7.1'
+    configs:
+      # TODO: Uncomment after resolve that it cannot pass exclude args
+      - 'projects/python/lefthook-astral.yaml'
+
+pre-commit:
+  parallel: true
+  commands:
+    biome:
+      glob: '*.ts'
+      run: '{run_npm} biome check --fix {staged_files}'
+      stage_fixed: true
