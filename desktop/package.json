@@ -16,6 +16,7 @@
     "typescript": "^5"
   },
   "dependencies": {
-    "@neutralinojs/lib": "^6.3.0"
+    "@neutralinojs/lib": "^6.3.0",
+    "bulma": "^1.0.4"
   }
 }

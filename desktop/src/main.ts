@@ -1,5 +1,5 @@
 import Neutralino from "@neutralinojs/lib";
-import "./styles.css";
+import "bulma/css/bulma.min.css";
 
 declare global {
   interface Window {
