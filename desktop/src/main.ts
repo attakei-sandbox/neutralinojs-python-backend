@@ -93,6 +93,10 @@ Neutralino.init();
 // Register event listeners
 Neutralino.events.on("trayMenuItemClicked", onTrayMenuItemClicked);
 Neutralino.events.on("windowClose", onWindowClose);
+Neutralino.events.on("showMessage", (e: CustomEvent) => {
+  console.log("Received message:", e.detail);
+  Neutralino.os.showMessageBox("Message from backend", e.detail);
+});
 
 // Conditional initialization: Set up system tray if not running on macOS
 if (window.NL_OS !== "Darwin") {
@@ -102,3 +106,12 @@ if (window.NL_OS !== "Darwin") {
 
 // Display app information
 showInfo();
+
+// Demo to send message to extension
+const extensionId = "dev.attakei.demo.neutralinojs.python.backend";
+const eventName = "helloExtension";
+const eventData = {
+  testValue: 10,
+};
+console.log("Sending message to extension");
+await Neutralino.extensions.dispatch(extensionId, eventName, eventData);
