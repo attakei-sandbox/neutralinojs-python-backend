@@ -15,6 +15,10 @@ tasks:
     dir: './desktop'
     cmds:
       - 'bun x neu run'
+  build-backend:
+    dir: './backend'
+    cmds:
+      - 'uv run pyinstaller --onefile --name=backend --console main.py'
   build-release:
     dir: './desktop'
     cmds:
