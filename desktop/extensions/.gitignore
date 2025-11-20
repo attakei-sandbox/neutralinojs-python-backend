@@ -1,0 +1,4 @@
+# To keep folders
+# ===============
+*
+!.gitignore
