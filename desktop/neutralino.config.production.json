@@ -1,0 +1,59 @@
+{
+  "$schema": "https://raw.githubusercontent.com/neutralinojs/neutralinojs/main/schemas/neutralino.config.schema.json",
+  "applicationId": "dev.attakei.demo.neutralinojs.python",
+  "version": "0.0.0",
+  "defaultMode": "window",
+  "port": 0,
+  "documentRoot": "/resources/",
+  "url": "/",
+  "enableServer": true,
+  "enableNativeAPI": true,
+  "tokenSecurity": "one-time",
+  "logging": {
+    "enabled": true
+  },
+  "enableExtensions": true,
+  "nativeAllowList": ["app.*", "os.*", "debug.log", "extensions.*"],
+  "extensions": [
+    {
+      "id": "dev.attakei.demo.neutralinojs.python.backend",
+      "commandWindows": "${NL_PATH}\\extensions\\backend.exe",
+      "commandMac": "${NL_PATH}/extensions/backend",
+      "commandLinux": "${NL_PATH}/extensions/backend"
+    }
+  ],
+  "modes": {
+    "window": {
+      "title": "desktop",
+      "width": 800,
+      "height": 500,
+      "minWidth": 400,
+      "minHeight": 200,
+      "center": true,
+      "fullScreen": false,
+      "alwaysOnTop": false,
+      "icon": "/resources/icons/appIcon.png",
+      "enableInspector": false,
+      "borderless": false,
+      "maximize": false,
+      "hidden": false,
+      "resizable": true,
+      "exitProcessOnClose": true
+    }
+  },
+  "cli": {
+    "binaryName": "desktop",
+    "resourcesPath": "/resources/",
+    "extensionsPath": "/extensions/",
+    "binaryVersion": "6.3.0",
+    "clientVersion": "6.3.0",
+    "frontendLibrary": {
+      "patchFile": "/index.html",
+      "devUrl": "http://localhost:5173",
+      "projectPath": "/",
+      "initCommand": "bun install",
+      "devCommand": "bun run dev",
+      "buildCommand": "bun run build"
+    }
+  }
+}

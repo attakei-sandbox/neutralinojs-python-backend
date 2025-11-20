@@ -20,6 +20,11 @@ tasks:
     cmds:
       - 'uv run pyinstaller --onefile --name=backend --console main.py'
   build-release:
+    deps: [build-backend]
     dir: './desktop'
     cmds:
-      - 'bun x neu build --release --clean --embed-resources {{.CLI_ARGS}}'
+      - >
+        bun x neu build
+        --release --clean --embed-resources
+        --config-file=neutralino.config.production.json
+        {{.CLI_ARGS}}
